@@ -1,11 +1,11 @@
 {
  "app": "SuzukiPDF",
- "version": "2.0.19",
+ "version": "2.0.20",
  "runtimeVersion": "44.5.1",
- "file": "SuzukiPDF-2.0.19.suzukipdf-update",
- "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.19.suzukipdf-update",
+ "file": "SuzukiPDF-2.0.20.suzukipdf-update",
+ "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.20.suzukipdf-update",
  "page": "https://github.com/phkdow/suzukipdf-updates/tree/main/setup",
- "size": 11456774,
- "sha256": "feb1613a07b6825e69486e7e281f6491863b098a95e79b660d76a8461080053f",
- "notes": "・スキャン風の文字を焼き付けて保存すると、Windows ではにじみが消えてくっきりした文字に見えていたのを直しました（検索・コピー用に重ねている見えない文字を、どのソフトでも描かれない方式に変えました）。すでに焼き付けたPDFは、焼き付け前のPDFからもう一度焼き付けてください。"
+ "size": 11462901,
+ "sha256": "52d5fc71a4b3328e58af6f2e212349afeacff419b1f624f6e4bd76db1c131c33",
+ "notes": ""
 }
