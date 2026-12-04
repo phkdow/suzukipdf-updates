@@ -1,11 +1,11 @@
 {
  "app": "SuzukiPDF",
- "version": "2.0.17",
+ "version": "2.0.18",
  "runtimeVersion": "44.5.1",
- "file": "SuzukiPDF-2.0.17.suzukipdf-update",
- "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.17.suzukipdf-update",
+ "file": "SuzukiPDF-2.0.18.suzukipdf-update",
+ "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.18.suzukipdf-update",
  "page": "https://github.com/phkdow/suzukipdf-updates/tree/main/setup",
- "size": 11454942,
- "sha256": "8e2652c5b322dbf5da889f8581e764077ed75dbe760528a37262f66aec3eaf54",
- "notes": "・テキストに「スキャン風」を追加しました（ホームの「フォント」の新しいボタン）。なし・弱・中・強から選ぶと、入力した文字の輪郭を少しにじませ、インクを真っ黒より少し浅くして、スキャンした書類の文字になじませます。保存したPDFや印刷でも同じ見た目で、文字の検索・コピーもできます。\n・テキストの不透明度を下げているときは、「詳細」ボタンに「30%」のような赤い印を出すようにしました（黒を選んでも灰色に見えて理由が分からない、をなくすため）。\n・テキストの不透明度は、アプリを起動し直すと100%に戻るようにしました。"
+ "size": 11455921,
+ "sha256": "07aba1b582e4bf1ee2cca3814bb0a8d89801761573873b1d57a0bac4b8c3ab88",
+ "notes": "・印刷で「片面」を選んでも、プリンターの初期設定によっては両面で印刷されていたのを直しました（片面・両面を必ずプリンターへ伝えます）。\n・印刷の「詳細設定…」で開く Windows の印刷画面が、Suzuki PDF で選んだプリンター・部数・片面/両面・用紙・向き・カラー/白黒で開くようにしました（今までは通常使うプリンターで、部数は1部と表示されていました）。\n・スキャン風を6段階（ごく弱・かなり弱・やや弱・弱・中・強）にし、全体のにじみを弱めました（今の「強」が前の「弱」と同じ強さです）。"
 }
