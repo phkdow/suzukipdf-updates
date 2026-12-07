@@ -1,11 +1,11 @@
 {
  "app": "SuzukiPDF",
- "version": "2.0.20",
+ "version": "2.0.21",
  "runtimeVersion": "44.5.1",
- "file": "SuzukiPDF-2.0.20.suzukipdf-update",
- "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.20.suzukipdf-update",
+ "file": "SuzukiPDF-2.0.21.suzukipdf-update",
+ "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.21.suzukipdf-update",
  "page": "https://github.com/phkdow/suzukipdf-updates/tree/main/setup",
- "size": 11462901,
- "sha256": "52d5fc71a4b3328e58af6f2e212349afeacff419b1f624f6e4bd76db1c131c33",
+ "size": 11463883,
+ "sha256": "4a589841c823f225f1cb3106906ad1f746256216dee8070f83da9158d6236962",
  "notes": ""
 }
