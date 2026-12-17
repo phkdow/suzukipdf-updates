@@ -1,11 +1,11 @@
 {
  "app": "SuzukiPDF",
- "version": "2.0.21",
+ "version": "2.0.22",
  "runtimeVersion": "44.5.1",
- "file": "SuzukiPDF-2.0.21.suzukipdf-update",
- "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.21.suzukipdf-update",
+ "file": "SuzukiPDF-2.0.22.suzukipdf-update",
+ "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.22.suzukipdf-update",
  "page": "https://github.com/phkdow/suzukipdf-updates/tree/main/setup",
- "size": 11463883,
- "sha256": "4a589841c823f225f1cb3106906ad1f746256216dee8070f83da9158d6236962",
- "notes": ""
+ "size": 11461408,
+ "sha256": "fa5ab052a3dfbf29fb2f32be6c8504b20db823dc4cc2d7b9da01f7a15dc75f84",
+ "notes": "・セル入力グループの「テンプレート」と「読み取って入力（仮）」を削除しました（「枠に合わせて入力」と「住所から位置図」は残ります。登録済みのテンプレートのPDFは消えずにアプリのデータフォルダに残ります）。\n・「枠に合わせて入力」で、欄の高さいっぱい近くまで文字を大きくできるようにしました（エクセルと同じく、左の項目名と同じ大きさで入ります）。"
 }
