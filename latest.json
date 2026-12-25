@@ -1,11 +1,11 @@
 {
  "app": "SuzukiPDF",
- "version": "2.0.24",
+ "version": "2.0.25",
  "runtimeVersion": "44.5.1",
- "file": "SuzukiPDF-2.0.24.suzukipdf-update",
- "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.24.suzukipdf-update",
+ "file": "SuzukiPDF-2.0.25.suzukipdf-update",
+ "url": "https://raw.githubusercontent.com/phkdow/suzukipdf-updates/main/updates/SuzukiPDF-2.0.25.suzukipdf-update",
  "page": "https://github.com/phkdow/suzukipdf-updates/tree/main/setup",
- "size": 11470992,
- "sha256": "72aadf51dbd676e21ce7ed808edd892095db3f74fe051d4eea792fd9a59aae48",
- "notes": ""
+ "size": 11473949,
+ "sha256": "3e7cb3a879b73a9a698fd169b0b72609afc3f561318e4cda52d0ce84982628b4",
+ "notes": "・リボン下の設定（吹き出し・図形・テキストなど）と、左のページ一覧のボタンで、アイコンだけだったボタンに短い文字（「先端」「太さ」「塗り」「左回転」など）を付けました。画面の幅が足りないときは、太字・斜体などの文字から順に消え、入りきらなければアイコンだけに戻ります。"
 }
